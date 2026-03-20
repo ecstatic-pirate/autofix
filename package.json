@@ -1,0 +1,28 @@
+{
+  "name": "autofix-skill",
+  "version": "2.0.0",
+  "description": "Autonomous fix-and-verify loop for Claude Code. TDD-first, worktree-isolated, max 3 cycles. Chains with /rootcause.",
+  "license": "MIT",
+  "author": "Shantanu Garg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ecstatic-pirate/autofix.git"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "autofix",
+    "tdd",
+    "autonomous",
+    "debugging"
+  ],
+  "bin": {
+    "autofix-skill": "install.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "install.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
