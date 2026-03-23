@@ -75,9 +75,9 @@ cat > /tmp/claude-autofix/evidence.json << 'EOF'
   "tests_written": false,
   "tests_fail_before_fix": false,
   "tests_pass_after_fix": false,
-  "gstack_attempted": false,
-  "gstack_verified": false,
-  "gstack_screenshot": null,
+  "browser_attempted": false,
+  "browser_verified": false,
+  "browser_screenshot": null,
   "blast_radius_checked": false,
   "cycle_count": 0,
   "max_cycles": 3,
@@ -272,7 +272,7 @@ Symptom must be **gone**. Not "reduced" or "less frequent."
 
 Update evidence.json:
 ```json
-{ "gstack_attempted": true, "gstack_verified": true, "gstack_screenshot": "{path}" }
+{ "browser_attempted": true, "browser_verified": true, "browser_screenshot": "{path}" }
 ```
 
 If symptom is still present → go to Step 8.
@@ -424,9 +424,9 @@ Codebase state: CLEAN — all attempted fixes reverted. Worktree removed.
   "tests_written": false,
   "tests_fail_before_fix": false,
   "tests_pass_after_fix": false,
-  "gstack_attempted": false,
-  "gstack_verified": false,
-  "gstack_screenshot": null,
+  "browser_attempted": false,
+  "browser_verified": false,
+  "browser_screenshot": null,
   "blast_radius_checked": false,
   "cycle_count": 0,
   "max_cycles": 3,
